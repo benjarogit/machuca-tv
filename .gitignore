@@ -1,0 +1,11 @@
+# Stage only the reviewed project files. Keep all research inputs elsewhere.
+*
+!/.gitignore
+!/README.md
+!/FINDINGS.md
+!/CONTRIBUTING.md
+!/check_baseline.py
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/finding.md
+!/.github/pull_request_template.md
