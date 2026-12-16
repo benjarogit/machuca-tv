@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """Offline count-only comparison against AOSP android-13.0.0_r1 P/4.9 ARM64."""
 import hashlib
 from pathlib import Path

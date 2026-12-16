@@ -9,3 +9,7 @@
 !/.github/ISSUE_TEMPLATE/
 !/.github/ISSUE_TEMPLATE/finding.md
 !/.github/pull_request_template.md
+!/LICENSE.md
+!/DEBLOAT.md
+!/debloat.py
+!/test_debloat.py
